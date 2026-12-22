@@ -32,7 +32,7 @@ header{position:fixed;inset:0 0 auto 0;z-index:50;backdrop-filter:blur(16px);bac
 h1{font-family:"Playfair Display",serif;font-size:clamp(52px,10vw,108px);line-height:.92;margin:18px 0 10px;color:#fff}
 h1 em{font-family:"Dancing Script",cursive;font-style:normal;color:var(--gold2);font-size:1.08em}
 .hero p{max-width:640px;font-size:18px;line-height:1.6;color:#ffe4ec}
-.mask{overflow:hidden}.mask span{display:block;animation:up 1s cubic-bezier(.2,.8,.2,1) both}.d1{animation-delay:.1s!important}.d2{animation-delay:.25s!important}.d3{animation-delay:.4s!important}
+.mask{overflow:hidden;display:block;width:100%}.mask>span{display:block;width:100%;animation:up 1s cubic-bezier(.2,.8,.2,1) both}.mask .ltr{display:inline-block}h1{width:100%}h1 .mask>span{white-space:nowrap}h1 em{display:inline-block;white-space:nowrap}.d1{animation-delay:.1s!important}.d2{animation-delay:.25s!important}.d3{animation-delay:.4s!important}
 @keyframes up{from{transform:translateY(110%);opacity:0}to{transform:none;opacity:1}}
 .accent{width:0;height:4px;background:linear-gradient(90deg,var(--rose),var(--gold));border-radius:99px;animation:grow 1s .5s forwards}@keyframes grow{to{width:120px}}
 .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
